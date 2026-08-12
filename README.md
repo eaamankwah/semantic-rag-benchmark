@@ -12,7 +12,7 @@
 
 This project implements, evaluates, and visually explains three generations of information-retrieval technology — **BM25** (sparse keyword search), **Word2Vec** (static embeddings), and a **Transformer** (contextual sentence embeddings) — on the [BEIR](https://github.com/beir-cellar/beir) benchmark's **Natural Questions (NQ)** dataset, and wires the strongest retriever into a working, interactive **RAG** demo built with Streamlit and OpenAI.
 
-> A full written analysis — Executive Summary, Problem Statement, Architecture, embedding-space analysis, value statement, limitations, and future work — is available in [`Semantic_Retrieval_System_Report.docx`](./Semantic_Retrieval_System_Report.docx).
+> A full written analysis — Executive Summary, Problem Statement, Architecture, embedding-space analysis, value statement, limitations, and future work — is available in [`Semantic_Retrieval_System_Report.pdf`](./Semantic_Retrieval_System_Report.pdf).
 
 ---
 
@@ -253,7 +253,7 @@ python -m pytest tests/ -v
 - Retrieval quality is evaluated in isolation; the generated RAG answers themselves are not scored for faithfulness or correctness in this project.
 - Results reflect one embedding model family (MiniLM) at benchmark scale on one domain (Wikipedia/NQ) — see the deep-dive comparison and the full report for how larger models (MPNet-base) shift these numbers further.
 
-*(Full discussion in the [written report](./Semantic_Retrieval_System_Report.docx), Section 11.)*
+*(Full discussion in the [written report](./Semantic_Retrieval_System_Report.pdf), Section 11.)*
 
 ## Future Work
 
@@ -264,7 +264,7 @@ python -m pytest tests/ -v
 - Add end-to-end RAG evaluation (answer faithfulness/correctness), e.g. via RAGAS-style LLM-as-judge scoring.
 - Track experiments (configs, datasets, metrics) automatically with a tool like MLflow or Weights & Biases.
 
-*(Full discussion in the [written report](./Semantic_Retrieval_System_Report.pdf.docx), Section 12.)*
+*(Full discussion in the [written report](./Semantic_Retrieval_System_Report.pdf), Section 12.)*
 
 ## References
 
@@ -279,7 +279,7 @@ python -m pytest tests/ -v
 9. Jolliffe, I. T. (2002). *Principal Component Analysis* (2nd ed.). Springer.
 10. Johnson, J., Douze, M., & Jégou, H. (2019). *Billion-scale Similarity Search with GPUs.* IEEE Big Data.
 
-*(Full 16-source reference list in the [written report](./Semantic_Retrieval_System_Report.docx), Section 13.)*
+*(Full 16-source reference list in the [written report](./Semantic_Retrieval_System_Report.pdf), Section 13.)*
 
 ---
 
