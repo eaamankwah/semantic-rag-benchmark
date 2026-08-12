@@ -1,0 +1,39 @@
+{
+  "component": "evaluator",
+  "timestamp": "2026-07-23T00:50:20.453145",
+  "total_tests": 5,
+  "passed_tests": 5,
+  "failed_tests": 0,
+  "test_details": [
+    {
+      "test_name": "test_complete_evaluation_pipeline",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-07-23T00:50:20.448179"
+    },
+    {
+      "test_name": "test_evaluation_with_different_scenarios",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-07-23T00:50:20.449335"
+    },
+    {
+      "test_name": "test_mrr_implementation",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-07-23T00:50:20.450429"
+    },
+    {
+      "test_name": "test_precision_at_k_implementation",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-07-23T00:50:20.451590"
+    },
+    {
+      "test_name": "test_recall_at_k_implementation",
+      "passed": true,
+      "error_message": null,
+      "timestamp": "2026-07-23T00:50:20.453059"
+    }
+  ]
+}
