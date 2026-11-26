@@ -134,30 +134,33 @@ flowchart TD
 ## Project Structure
 
 ```
-project/starter/
-├── README.md                                  # This file
-├── Semantic_Retrieval_System_Report.docx       # Full written report (13 sections + figures)
-├── requirements.txt                           # All dependencies
-├── src/                                        # Core retrieval modules
-│   ├── data_loader.py                          # BEIR/Natural Questions loader + sampler
-│   ├── bm25_retriever.py                       # BM25 keyword retriever
-│   ├── word2vec_retriever.py                   # Word2Vec static-embedding retriever + tuner
-│   ├── transformer_retriever.py                # Transformer semantic retriever
-│   ├── evaluator.py                            # Recall@k / Precision@k / MRR (from scratch)
-│   └── utils.py                                # Shared preprocessing, timing, logging helpers
-├── tests/                                      # Unit test suite (20/20 passing)
-│   ├── test_bm25_retriever.py
-│   ├── test_word2vec_retriever.py
-│   ├── test_transformer_retriever.py
-│   ├── test_evaluator.py
-│   └── test_results/                           # Logged metrics per test run (JSON)
-├── notebooks/
-│   └── unified_retrieval_comparison.ipynb      # Full benchmark, charts, PCA/t-SNE, RAG write-up
-└── streamlit/                                  # Interactive RAG demo application
-    ├── app.py                                  # Retriever picker + live query UI
-    ├── rag_system.py                           # Retrieval → prompt → OpenAI generation
-    ├── demo_data.py                            # Small illustrative demo corpus
-    └── .env.example                            # OpenAI API key template
+semantic-rag-benchmark/
+├── README.md                                  # Project overview, benchmark results, and setup guide
+├── LICENSE                                    # MIT License
+├── Semantic_Retrieval_System_Report.pdf       # Full written report (13 sections + figures)
+├── architecture_diagram_preview.png           # System architecture diagram
+└── starter/
+    ├── requirements.txt                       # All Python dependencies
+    ├── src/                                   # Core retrieval modules
+    │   ├── data_loader.py                     # BEIR/Natural Questions loader + sampler
+    │   ├── bm25_retriever.py                  # BM25 keyword retriever
+    │   ├── word2vec_retriever.py              # Word2Vec static-embedding retriever + tuner
+    │   ├── transformer_retriever.py           # Transformer semantic retriever
+    │   ├── evaluator.py                       # Recall@k / Precision@k / MRR (from scratch)
+    │   └── utils.py                           # Shared preprocessing, timing, logging helpers
+    ├── tests/                                 # Unit test suite (20/20 passing)
+    │   ├── test_bm25_retriever.py
+    │   ├── test_word2vec_retriever.py
+    │   ├── test_transformer_retriever.py
+    │   ├── test_evaluator.py
+    │   └── test_results/                      # Logged metrics per test run (JSON)
+    ├── notebooks/
+    │   └── unified_retrieval_comparison.ipynb # Full benchmark, charts, PCA/t-SNE, RAG write-up
+    └── streamlit/                             # Interactive RAG demo application
+        ├── app.py                             # Retriever picker + live query UI
+        ├── rag_system.py                      # Retrieval → prompt → OpenAI generation
+        ├── demo_data.py                       # Small illustrative demo corpus
+        └── .env.example                       # OpenAI API key template
 ```
 
 ## Dataset
