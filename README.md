@@ -178,8 +178,9 @@ Sampling is seeded and configurable in `data_loader.py` (`query_sample_size`), s
 ## Installation
 
 ```bash
-# 1. Clone / unzip the project and enter it
-cd project/starter
+
+# 1. git clone repository
+cd semantic-rag-benchmark/starter
 
 # 2. Create and activate a virtual environment
 python3 -m venv .venv
